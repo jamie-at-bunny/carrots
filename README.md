@@ -2,6 +2,8 @@
 
 The bunny.net theme for code editors. Navy backgrounds and warm sunset syntax colours, generated for each editor from one palette.
 
+![Carrots Dark in Zed, with Rust and TypeScript side by side and a terminal below](assets/cover.png)
+
 ## Install
 
 ### Zed
@@ -26,6 +28,7 @@ src/preview.mjs            template for the HTML preview
 ports/zed/                 the Zed extension (themes/carrots.json is generated)
 preview/index.html         generated swatches and a code sample
 samples/                   the same code for screenshots of every port
+assets/cover.png           the README cover image
 scripts/build.mjs          generates all ports
 scripts/contrast.mjs       checks text colours against WCAG contrast minimums
 ```
