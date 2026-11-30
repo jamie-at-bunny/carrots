@@ -1,0 +1,7 @@
+id = "carrots"
+name = "Carrots"
+version = "0.1.0"
+schema_version = 1
+authors = ["bunny.net"]
+description = "Carrots, the bunny.net theme"
+repository = "https://github.com/BunnyWay/carrots"

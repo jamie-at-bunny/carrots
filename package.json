@@ -1,0 +1,17 @@
+{
+  "name": "carrots",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Carrots, the bunny.net theme for code editors",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node scripts/contrast.mjs",
+    "contrast": "node scripts/contrast.mjs",
+    "dev:zed": "node scripts/build.mjs && mkdir -p ~/.config/zed/themes && cp ports/zed/themes/carrots.json ~/.config/zed/themes/carrots.json"
+  }
+}
